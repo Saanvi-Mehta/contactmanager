@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body class="dashboard-page">
+
+    <div class="dashboard-container">
+
+        <header class="dashboard-header">
+
+            <div class="brand-mark">CM</div>
+
+            <p class="eyebrow">YOUR PERSONAL CONTACT SPACE</p>
+
+            <h1>Contact Manager</h1>
+
+            <p class="header-subtitle">
+                Keep all your connections in one place.
+            </p>
+
+        </header>
+
+
+        <section class="welcome-panel">
+
+            <p class="welcome-label">YOUR DASHBOARD</p>
+
+            <h2>Welcome back, {{ username }}!</h2>
+
+            <p>What would you like to do today?</p>
+
+        </section>
+
+
+        <section class="dashboard-actions">
+
+            <a href="/add_contact" class="action-card">
+
+                <span class="action-icon">＋</span>
+
+                <span class="action-text">
+                    <strong>Add New Contact</strong>
+                    <small>Save a new contact to your list</small>
+                </span>
+
+                <span class="card-arrow">→</span>
+
+            </a>
+
+
+            <a href="/contacts" class="action-card">
+
+                <span class="action-icon">▤</span>
+
+                <span class="action-text">
+                    <strong>View My Contacts</strong>
+                    <small>Manage your saved contacts</small>
+                </span>
+
+                <span class="card-arrow">→</span>
+
+            </a>
+
+        </section>
+
+
+        <a href="/logout" class="logout-link"
+   onclick="return confirm('Are you sure you want to log out?')">Logout</a>
+
+    </div>
+
+</body>
+</html>

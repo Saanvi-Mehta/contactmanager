@@ -1,0 +1,352 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    background-color: #f2f5f9;
+    color: #243b55;
+    text-align: center;
+    margin: 0;
+    padding: 18px 15px;
+}
+
+/* Common Header */
+
+.brand-mark {
+    background-color: white;
+    color: #4568dc;
+    width: 45px;
+    height: 45px;
+    border-radius: 12px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.eyebrow {
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.header-subtitle {
+    font-size: 15px;
+    color: #e5eaf5;
+}
+
+/* Compact Page Header */
+
+.page-header {
+    background: linear-gradient(135deg, #243b55, #4568dc);
+    color: white;
+    padding: 15px;
+    border-radius: 12px;
+    max-width: 850px;
+    margin: 0 auto 15px;
+}
+
+.page-header h1 {
+    color: white;
+    font-size: 30px;
+    margin: 8px 0;
+}
+
+.page-header .eyebrow {
+    margin: 8px 0;
+}
+
+.page-header .header-subtitle {
+    margin: 5px 0;
+}
+
+/* Forms */
+
+form {
+    background-color: white;
+    width: 450px;
+    max-width: 100%;
+    margin: 15px auto;
+    padding: 18px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+}
+
+form table {
+    width: 100%;
+    margin: auto;
+    border-spacing: 0 5px;
+    font-size: 17px;
+}
+
+form td {
+    padding: 4px;
+    text-align: left;
+}
+
+form label {
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 9px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border: 2px solid #4568dc;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #4568dc;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #243b55;
+}
+
+/* Links */
+
+a {
+    color: #4568dc;
+    text-decoration: none;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #243b55;
+    text-decoration: underline;
+}
+
+/* Contacts Table */
+
+body > table {
+    width: 90%;
+    max-width: 850px;
+    margin: 15px auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+body > table th,
+body > table td {
+    border: 1px solid #ddd;
+    padding: 9px;
+}
+
+body > table th {
+    background-color: #4568dc;
+    color: white;
+}
+
+body > table tr:hover {
+    background-color: #f2f5f9;
+}
+
+/* Dashboard */
+
+.dashboard-page {
+    padding: 40px 20px;
+}
+
+.dashboard-container {
+    max-width: 850px;
+    margin: auto;
+}
+
+.dashboard-header,
+.auth-header {
+    background: linear-gradient(135deg, #243b55, #4568dc);
+    color: white;
+    padding: 30px 20px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+}
+
+.dashboard-header .brand-mark,
+.auth-header .brand-mark {
+    width: 55px;
+    height: 55px;
+}
+
+.dashboard-header h1,
+.auth-header h1 {
+    color: white;
+    font-size: 38px;
+    margin: 12px 0;
+}
+
+.dashboard-header .eyebrow,
+.auth-header .eyebrow {
+    letter-spacing: 3px;
+}
+
+.welcome-panel {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.welcome-label {
+    color: #4568dc;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.welcome-panel h2 {
+    font-size: 28px;
+    margin: 12px 0;
+}
+
+.dashboard-actions {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.dashboard-page .action-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    text-align: left;
+    color: #243b55;
+    margin: 0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    transition: 0.3s;
+}
+
+.action-card:hover {
+    transform: translateY(-5px);
+    text-decoration: none;
+    color: #4568dc;
+}
+
+.action-icon {
+    font-size: 32px;
+    color: #4568dc;
+}
+
+.action-text {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.action-text strong {
+    font-size: 18px;
+}
+
+.action-text small {
+    color: #777;
+    font-size: 14px;
+}
+
+.card-arrow {
+    margin-left: auto;
+    font-size: 25px;
+}
+
+.dashboard-page .logout-link {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 10px 25px;
+    background-color: #243b55;
+    color: white;
+    border-radius: 6px;
+}
+
+/* Login and Registration */
+
+.auth-page {
+    padding: 25px 15px;
+}
+
+.auth-container {
+    max-width: 650px;
+    margin: auto;
+}
+
+.auth-form {
+    width: 100%;
+    max-width: 520px;
+    padding: 25px;
+    text-align: left;
+}
+
+.auth-form h2,
+.form-description {
+    text-align: center;
+}
+
+.form-description {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.auth-form button {
+    width: 100%;
+    margin-top: 8px;
+}
+
+.auth-footer {
+    margin-top: 20px;
+}
+
+.auth-footer a {
+    font-weight: bold;
+}
+
+/* Smaller Screens */
+
+@media (max-width: 600px) {
+
+    .dashboard-actions {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-header h1,
+    .auth-header h1 {
+        font-size: 30px;
+    }
+
+    .auth-form {
+        padding: 20px;
+    }
+
+    body > table {
+        width: 100%;
+        font-size: 14px;
+    }
+
+}

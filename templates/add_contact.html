@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Contact</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+
+<header class="page-header">
+
+    <div class="brand-mark">CM</div>
+
+    <p class="eyebrow">MANAGE YOUR CONNECTIONS</p>
+
+    <h1>Contact Manager</h1>
+
+    <p class="header-subtitle">
+        Add a new contact to your collection.
+    </p>
+
+</header>
+
+<form method="POST" action="/add_contact">
+        <table>
+            <tr>
+                <td><label>Name:</label></td>
+                <td><input type="text" name="name" required></td>
+            </tr>
+            <tr>
+                <td><label>Phone Number:</label></td>
+                <td><input type="text" name="phone" required></td>
+            </tr>
+            <tr>
+                <td><label>Email:</label></td>
+                <td><input type="email" name="email"></td>
+            </tr>
+            <tr>
+                <td><label>College:</label></td>
+                <td><input type="text" name="college"></td>
+            </tr>
+            <tr>
+                <td colspan="2" style="text-align: center;"><button type="submit">Save Contact</button></td>
+            </tr>
+        </table>
+</form>
+
+    <br>
+
+    <a href="/dashboard">Back to Dashboard</a>
+
+</body>
+</html>

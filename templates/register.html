@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Registration</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    
+<header class="page-header">
+
+    <div class="brand-mark">CM</div>
+
+    <p class="eyebrow">GET STARTED</p>
+
+    <h1>Contact Manager</h1>
+
+    <p class="header-subtitle">
+        Create your account and organize your connections.
+    </p>
+
+</header>
+
+
+    <form method="POST" action="/register">
+         <table>
+            <tr>
+                <td><label>Username:</label></td>
+                <td><input type="text" name="username" required></td>
+            </tr>
+            <tr>
+                <td><label>Email:</label></td>
+                <td><input type="email" name="email" required></td>
+            </tr>
+            <tr>
+                <td><label>Password:</label></td>
+                <td><input type="password" name="password" required></td>
+            </tr>
+            <tr>
+                <td colspan="2" style="text-align: center;"><button type="submit">Register</button></td>
+            </tr>
+        </table>
+    </form>
+
+    <p>Already have an account? <a href="/login">Login here</a></p>
+
+</body>
+</html>

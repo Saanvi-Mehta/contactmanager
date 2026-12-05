@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Contact</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    
+<header class="page-header">
+
+    <div class="brand-mark">CM</div>
+
+    <p class="eyebrow">UPDATE YOUR DETAILS</p>
+
+    <h1>Contact Manager</h1>
+
+    <p class="header-subtitle">
+        Keep your contact information up to date.
+    </p>
+
+</header>
+
+
+    <form method="POST">
+        <table cellpadding="4" cellspacing="0">
+            <tr>
+                <td><label>Name:</label></td>
+                <td><input type="text" name="name" value="{{ contact.name }}" style="font-size: 18px" required></td>
+            </tr>
+            <tr>
+                <td><label>Phone Number:</label></td>
+                <td><input type="text" name="phone" value="{{ contact.phone }}" required></td>
+            </tr>
+            <tr>
+                <td><label>Email:</label></td>
+                <td><input type="email" name="email" value="{{ contact.email }}" required></td>
+            </tr>
+            <tr>
+                <td><label>College:</label></td>
+                <td><input type="text" name="college" value="{{ contact.college }}" required></td>
+            </tr>
+            <tr>
+                <td colspan="2" style="text-align: center;"><button type="submit">Update Contact</button></td>
+            </tr>
+        </table>
+    </form>
+
+    <a href="/contacts">Back to Contacts</a>
+
+</body>
+</html>
