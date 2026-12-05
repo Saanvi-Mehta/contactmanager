@@ -2,7 +2,7 @@
 # Environment files and secrets
 .env
 .env.*
-pwd.env
+
 
 # Python cache
 __pycache__/
