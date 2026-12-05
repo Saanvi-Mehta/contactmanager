@@ -21,4 +21,4 @@ A beginner-friendly web application built using Python and MySQL to manage perso
 This project was created as my first learning project to practice Python web development, database connectivity, and CRUD operations.
 
 ## Author
-Saanvi mehta
+Saanvi Mehta
